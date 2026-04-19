@@ -1,0 +1,15 @@
+J. Nurmurodov, O. Askaraliyev, R. R. Sharma and K. Mamirov, "ESP32-Enabled Secure LiFi Sensor Nodes with Lightweight Post-Quantum Cryptography for Indoor IoT," 2025 Optical Communication, Photonics, Telecommunications, and Intelligent Machine Applications (OPTIMA), Tashkent, Uzbekistan, 2025, pp. 429-435, doi: 10.1109/OPTIMA67660.2025.11380340. keywords: {Wireless communication;Wireless sensor networks;Protocols;Microcontrollers;Light fidelity;Throughput;Telecommunications;Sensors;Cryptography;Visible light communication;LiFi;visible light communication;ESP32;postquantum cryptography;Kyber;IoT security;lightweight cryptography},
+
+
+
+
+
+
+M. A. G. d. l. Torre, I. A. M. Sandoval, G. T. F. d. Abreu and L. H. Encinas, "Post-Quantum Wireless-Based Key Encapsulation Mechanism via CRYSTALS-Kyber for Resource-Constrained Devices," in IEEE Access, vol. 13, pp. 66714-66725, 2025, doi: 10.1109/ACCESS.2025.3560023. keywords: {Security;Wireless communication;Public key;Polynomials;Lattices;Encryption;Communication system security;Zinc;Vectors;NIST;CRYSTALS-Kyber;physical layer security;post-quantum cryptography;wireless communications},
+
+
+
+
+
+
+ F. Suleiman and K. Javeed, "A Hybrid ASCON–Kyber Lightweight Framework Using MQTT Protocol for Constrained Devices," 2025 12th International Conference on Electrical and Electronics Engineering (ICEEE), Istanbul, Turkiye, 2025, pp. 413-417, doi: 10.1109/ICEEE67194.2025.11262027. keywords: {Ciphers;Protocols;Quantum computing;Microcontrollers;Power system management;Memory management;NIST;Hardware;Encryption;Payloads;lightweight;Kyber-768;MQTT;ASCON-128;Raspberry Pi},

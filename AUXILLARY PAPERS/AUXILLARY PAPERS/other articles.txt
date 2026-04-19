@@ -1,0 +1,35 @@
+1. 
+https://www.mdpi.com/2073-8994/17/6/881
+MDPI and ACS Style
+Ehsan, M.A.; Alayed, W.; Rehman, A.U.; Hassan, W.u.; Zeeshan, A. Post-Quantum KEMs for IoT: A Study of Kyber and NTRU. Symmetry 2025, 17, 881. https://doi.org/10.3390/sym17060881
+
+2.
+Efficient Implementation of CRYSTALS-KYBER Key Encapsulation Mechanism on ESP32
+https://arxiv.org/html/2503.10207v1
+
+3.
+Adere, K., Hailu, S., Tseghai, A. et al. Systematic review on securing IoT systems with post quantum cryptography emerging threats, countermeasures, and future research needs. Discover Internet Things 6, 14 (2026). https://doi.org/10.1007/s43926-025-00275-6
+
+4. 
+https://www.sciencedirect.com/science/article/abs/pii/S2542660524003329
+Changsheng Ma, Achyut Shankar, Saru Kumari, Chien-Ming Chen,
+A lightweight BRLWE-based post-quantum cryptosystem with side-channel resilience for IoT security,
+Internet of Things,
+Volume 28,
+2024,
+101391,
+ISSN 2542-6605,
+https://doi.org/10.1016/j.iot.2024.101391.
+
+5.
+Post-Quantum Cryptography for Internet of Things: A Survey on Performance and Optimization
+https://arxiv.org/abs/2401.17538
+https://doi.org/10.48550/arXiv.2401.17538
+
+6.
+
+Moura, P., et al. "Post-Quantum Cryptography for the Internet of Things: new approach," in The Journal of Engineering and Exact Sciences, vol. 11, pp. 21741, 2025.
+
+
+
+
